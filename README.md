@@ -12,6 +12,12 @@ Open PowerShell in the folder containing `app.py`. The existing virtual environm
 
 Open [Matru Saathi](http://127.0.0.1:8001/) in a current browser. Stop the server with Ctrl+C. Use the server URL to load the app. Opening the HTML file directly skips the API. No separate database service, JavaScript build or external AI connection is required.
 
+### VS Code Go Live
+
+Open this project folder directly in VS Code. Start FastAPI with the command above. Go Live is optional. It serves static files and cannot run the Python API. This workspace limits Live Server to the public `static` folder. Its start page opens the local FastAPI app when available and shows the startup command otherwise. Restart Live Server after changing its settings.
+
+If you see an error mentioning `<!DOCTYPE` or invalid JSON on port 5500, stop Live Server and use [port 8001](http://127.0.0.1:8001/) directly. Never serve the project root through a static web server because it contains the private SQLite database.
+
 For a fresh setup, use Python 3.10+ with SQLite and OpenSSL scrypt support. Run these commands once before starting the server.
 
 ```powershell
