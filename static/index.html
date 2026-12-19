@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Open Matru Saathi</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="wrap narrow section">
+    <h1>Matru Saathi</h1>
+    <p>Go Live can preview files. To use the app, start FastAPI in the VS Code PowerShell terminal from the folder containing <code>app.py</code>.</p>
+    <p class="section"><code>.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8001</code></p>
+    <p>Keep the terminal open, then use the link below.</p>
+    <a id="open" class="btn" href="http://127.0.0.1:8001/">Open Matru Saathi</a>
+  </main>
+  <script>
+    // Only a local VS Code preview should hand off to this computer's app.
+    if (['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname)) {
+      const app = document.getElementById('open').href;
+      const logo = new Image();
+      logo.onload = () => location.replace(app);
+      logo.src = app + 'static/mark.svg';
+    }
+  </script>
+</body>
+</html>

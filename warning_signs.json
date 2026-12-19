@@ -1,0 +1,1217 @@
+{
+  "sources": [
+    [
+      "NHM India · SSBSK operational guideline, section 4.10 and Forms 5–6, printed p. 123",
+      "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=149"
+    ],
+    [
+      "CDC · Urgent maternal warning signs and symptoms",
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    [
+      "WHO · World Health Day 2025, after birth",
+      "https://www.who.int/campaigns/world-health-day/2025/key-messages"
+    ],
+    [
+      "NICE · Postnatal care, NG194, physical health of the woman",
+      "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=14"
+    ],
+    [
+      "NHS · Postpartum psychosis",
+      "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/"
+    ],
+    [
+      "NHS · Symptoms of a stroke",
+      "https://www.nhs.uk/conditions/stroke/symptoms/"
+    ],
+    [
+      "American Heart Association · Advancing maternal health toolkit, p. 11",
+      "https://www.heart.org/en/-/media/Files/Professional/Quality-Improvement/Maternal-Health/AHA_Advancing-Maternal-Health-Toolkit_FINAL_0426.pdf?sc_lang=en#page=11"
+    ],
+    [
+      "NHS · Jaundice",
+      "https://www.nhs.uk/conditions/jaundice/"
+    ],
+    [
+      "UCLH · Advice and exercise following childbirth, bladder and bowel care",
+      "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/advice-and-exercise-following-childbirth"
+    ],
+    [
+      "Cambridge University Hospitals · Third and fourth degree perineal tears",
+      "https://www.cuh.nhs.uk/patient-information/third-and-fourth-degree-perineal-tears/"
+    ],
+    [
+      "Government of Odisha · Emergency telephone numbers",
+      "https://odisha.gov.in/en/contacts/emergency"
+    ],
+    [
+      "Mayo Clinic · Postpartum complications",
+      "https://www.mayoclinic.org/healthy-lifestyle/labor-and-delivery/in-depth/postpartum-complications/art-20446702"
+    ],
+    [
+      "NHM India · Maternal health services, postpartum complications, p. 31",
+      "https://www.nhm.gov.in/New_Updates_2018/Guidelines_on_Operationalization_of_Maternal_Health_Services_during_the_Covid-19_Pandemic.pdf#page=31"
+    ],
+    [
+      "AHA · Acute hypertension in pregnancy and postpartum algorithm, slide 38",
+      "https://www.heart.org/en/-/media/files%20/Professional/Quality%20Improvement/Maternal%20Health/Advancing%20Maternal%20Health%20November%20Webinar%20FINAL#page=38"
+    ],
+    [
+      "WHO-hosted · My Health Booklet, maternal warning signs, p. 32",
+      "https://www.who.int/docs/librariesprovider2/default-document-library/my-health-booklet_en_rom_2025.08.15---digital.pdf?download=true#page=32"
+    ]
+  ],
+  "signs": [
+    {
+      "id": "loss",
+      "title": "Heavy bleeding",
+      "sign": "A sudden gush, a soaked pad within an hour, large clots about egg-size or bigger, or passing tissue.",
+      "concern": "Haemorrhage or retained tissue. Rapid blood loss can cause shock.",
+      "refs": [
+        1,
+        2,
+        4,
+        12,
+        15
+      ],
+      "cues": [
+        "heavy bleeding",
+        "bleeding heavily",
+        "soaking a pad",
+        "soaked a pad",
+        "large clots",
+        "big clots",
+        "passing tissue",
+        "bahut khoon",
+        "zyada bleeding",
+        "bahut bleeding",
+        "bleeding a lot",
+        "bleeding is heavy",
+        "soaked through a pad",
+        "soaking through a pad",
+        "large blood clots",
+        "passing large clots",
+        "bahut zyada khoon",
+        "bohot khoon",
+        "khoon bahut",
+        "khoon zyada",
+        "bahut jyada khoon",
+        "bleeding badh gayi",
+        "pad bhar gaya",
+        "pad bheeg gaya",
+        "blood is pouring",
+        "bleeding is getting worse",
+        "pad har ghante bhar",
+        "hourly soaked pads",
+        "soaking one pad an hour",
+        "soaking a pad every hour",
+        "soaking through one pad",
+        "soaked one pad",
+        "one pad in an hour",
+        "pad every hour",
+        "egg sized clot",
+        "egg sized clots",
+        "passing clots",
+        "passing large blood clots",
+        "soaked a sanitary pad",
+        "soaking through pads"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "faint",
+      "title": "Fainting or dizziness",
+      "sign": "Passing out, gaps in memory, or dizziness that persists or keeps returning.",
+      "concern": "Blood loss, anaemia or a circulation problem can reduce oxygen delivery.",
+      "refs": [
+        1,
+        2,
+        12
+      ],
+      "cues": [
+        "fainted",
+        "fainting",
+        "passed out",
+        "blacked out",
+        "unconscious",
+        "dizzy",
+        "dizziness",
+        "chakkar",
+        "behosh",
+        "i feel faint",
+        "feeling faint",
+        "lost consciousness",
+        "lightheaded",
+        "light headed",
+        "behoshi",
+        "chakar",
+        "chakkar aa rahe",
+        "room is spinning"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "fit",
+      "title": "Seizure or collapse",
+      "sign": "A fit, convulsions, collapse or difficulty waking the mother.",
+      "concern": "Eclampsia or another acute brain or circulation problem.",
+      "refs": [
+        1,
+        3,
+        12
+      ],
+      "cues": [
+        "fit",
+        "fits",
+        "seizure",
+        "convulsions",
+        "convulsion",
+        "collapsed",
+        "cannot wake",
+        "not waking",
+        "daura",
+        "daure",
+        "not responding",
+        "not waking up",
+        "could not wake",
+        "cannot wake her",
+        "daura pada",
+        "jhatke",
+        "seizures",
+        "had a seizure",
+        "is not responding"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "stroke",
+      "title": "Sudden changes in speech or movement",
+      "sign": "Speech becomes strange or slurred, the face droops or one side feels weak or numb, even briefly.",
+      "concern": "Possible stroke. Delayed treatment can lead to lasting disability.",
+      "refs": [
+        1,
+        6
+      ],
+      "cues": [
+        "slurred speech",
+        "face drooping",
+        "one sided weakness",
+        "cannot speak",
+        "one side is weak",
+        "speech problems",
+        "speech is slurred",
+        "speaking abnormally",
+        "speech is strange",
+        "cannot lift one arm",
+        "face is drooping",
+        "one side feels numb",
+        "bolne mein dikkat",
+        "bol nahi pa rahi",
+        "trouble speaking",
+        "face droops",
+        "cannot move one side"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "head",
+      "title": "Severe or persistent headache",
+      "sign": "A sudden severe headache, pain that keeps getting worse or will not settle, or headache with dizziness.",
+      "concern": "Pre-eclampsia, a neurological problem or a complication after spinal anaesthesia.",
+      "refs": [
+        2,
+        4
+      ],
+      "cues": [
+        "severe headache",
+        "worst headache",
+        "persistent headache",
+        "splitting headache",
+        "headache won’t go away",
+        "headache will not go away",
+        "tez sar dard",
+        "bahut tez sar dard",
+        "headache that will not go away",
+        "headache is severe",
+        "terrible headache",
+        "unbearable headache",
+        "thunderclap headache",
+        "headache is getting worse",
+        "headache will not stop",
+        "sar phat raha",
+        "sir phat raha",
+        "sir me tez dard",
+        "sar mein tez dard",
+        "sar mein bahut dard",
+        "sir mein bahut dard",
+        "tez sir dard",
+        "sir mein tez dard",
+        "sar me tez dard",
+        "sar me bahut dard",
+        "sir me bahut dard",
+        "sar mein bahut tez dard",
+        "sir mein bahut tez dard",
+        "sir me bahut tez dard",
+        "sar me bahut tez dard"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "eyes",
+      "title": "Vision changes",
+      "sign": "Blurring, double vision, flashing lights, dark patches or temporary loss of sight.",
+      "concern": "Possible severe blood pressure or neurological complication.",
+      "refs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "cues": [
+        "blurred vision",
+        "blurry vision",
+        "vision is blurry",
+        "double vision",
+        "flashing lights",
+        "loss of vision",
+        "cannot see",
+        "dhundhla",
+        "dhundla",
+        "vision changes",
+        "blurry eyesight",
+        "vision is blurred",
+        "vision has changed",
+        "seeing double",
+        "things look blurry",
+        "everything is blurry",
+        "blurry",
+        "blind spots",
+        "flashes of light",
+        "dhundhala",
+        "dhundhula",
+        "dhundhlee",
+        "dhundhli",
+        "dhundli",
+        "dikh nahi raha",
+        "saaf nahi dikh raha",
+        "dhundhla dikh raha hai",
+        "dhundla dikh raha hai",
+        "aankhon ke aage andhera"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "pressure",
+      "title": "Severely raised blood pressure",
+      "sign": "A measured top number of 160 or more OR bottom number of 110 or more, in mmHg. Either is enough.",
+      "concern": "Severe hypertension raises the risk of seizures or stroke, even if the mother feels well.",
+      "refs": [
+        7,
+        14
+      ],
+      "cues": [
+        "severe hypertension",
+        "severely high blood pressure"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "face",
+      "title": "Extreme swelling",
+      "sign": "Marked puffiness of the face, lips or hands, especially if opening the eyes or bending fingers is hard.",
+      "concern": "May accompany a serious blood pressure problem. Swelling of the mouth can affect breathing.",
+      "refs": [
+        1,
+        2,
+        12
+      ],
+      "cues": [
+        "swollen face",
+        "face is swollen",
+        "swollen lips",
+        "face swelling",
+        "hands are very swollen",
+        "chehre par sujan",
+        "extreme swelling of my hands",
+        "extreme swelling of my face",
+        "face has swollen",
+        "chehra suj gaya",
+        "chehre pe sujan",
+        "haath bahut suj"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "breath",
+      "title": "Breathing difficulty",
+      "sign": "New breathlessness, tightness in the throat, or trouble breathing while talking or lying flat.",
+      "concern": "A lung clot, heart failure or another serious breathing problem.",
+      "refs": [
+        1,
+        2,
+        4,
+        12
+      ],
+      "cues": [
+        "breathless",
+        "breathlessness",
+        "trouble breathing",
+        "shortness of breath",
+        "short of breath",
+        "difficulty breathing",
+        "cannot breathe",
+        "can’t breathe",
+        "hard to breathe",
+        "saans phool",
+        "saans lene mein dikkat",
+        "saans nahi aa rahi",
+        "cannot catch my breath",
+        "difficulty in breathing",
+        "struggling to breathe",
+        "hard to breath",
+        "breathing problems",
+        "difficulty in taking breath",
+        "trouble catching my breath",
+        "breathing problem",
+        "short of air",
+        "saans lene me dikkat",
+        "saans lene mein takleef",
+        "saans nahi aa rahi hai",
+        "saans nahi le pa rahi",
+        "saans phul",
+        "sans phool",
+        "saans ful",
+        "saans chadh",
+        "saans lene me takleef",
+        "saans lene mein mushkil",
+        "saans lene me mushkil",
+        "saans lene mai dikkat",
+        "saans lene mein dikkat ho rahi",
+        "short of breath when lying flat",
+        "cannot catch her breath"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "chest",
+      "title": "Chest or heartbeat changes",
+      "sign": "Chest pressure or pain, a racing or irregular heartbeat, or severe pain in the back or shoulder.",
+      "concern": "Heart disease, a dangerous rhythm or a clot in the lungs.",
+      "refs": [
+        2,
+        4,
+        12
+      ],
+      "cues": [
+        "chest pain",
+        "chest hurts",
+        "chest tightness",
+        "racing heart",
+        "fast heartbeat",
+        "heart is racing",
+        "irregular heartbeat",
+        "severe back pain",
+        "severe shoulder pain",
+        "seene mein dard",
+        "pain in my chest",
+        "pain in chest",
+        "pressure in my chest",
+        "heart beating fast",
+        "heart is beating fast",
+        "palpitations",
+        "chest feels tight",
+        "my heart is pounding",
+        "seene me dard",
+        "chhati mein dard",
+        "dhadkan tez",
+        "dil tez dhadak"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "limb",
+      "title": "Painful or swollen limb",
+      "sign": "Pain, heat, redness or swelling in a calf, leg or arm, especially on one side.",
+      "concern": "A deep vein clot can travel to the lungs.",
+      "refs": [
+        2,
+        3,
+        4,
+        15
+      ],
+      "cues": [
+        "calf pain",
+        "calf hurts",
+        "swollen leg",
+        "leg is swollen",
+        "one leg is swollen",
+        "swollen arm",
+        "pain in one leg",
+        "ek pair mein sujan",
+        "ek pair me sujan",
+        "pain in my calf",
+        "swollen legs",
+        "pain in my leg",
+        "one leg hurts",
+        "one swollen leg",
+        "left leg is swollen",
+        "right leg is swollen",
+        "my leg is red",
+        "swelling in one leg",
+        "one leg swelling",
+        "one arm is swollen",
+        "pindli mein dard",
+        "ek pair suj gaya",
+        "left calf hurts",
+        "right calf hurts",
+        "one calf hurts",
+        "pain in my left leg",
+        "pain in my right leg",
+        "one leg is red"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "temp",
+      "title": "Fever or chills",
+      "sign": "A temperature of 38 °C / 100.4 °F or higher, reported fever or shaking chills. A thermometer is optional.",
+      "concern": "An infection of the uterus, breast, wound or urinary tract can progress to sepsis.",
+      "refs": [
+        1,
+        2,
+        4,
+        13,
+        15
+      ],
+      "cues": [
+        "fever",
+        "feverish",
+        "bukhar",
+        "bukhaar",
+        "chills",
+        "shivering",
+        "high temperature",
+        "running a temperature",
+        "feeling hot and cold",
+        "shaking chills",
+        "feeling feverish",
+        "body is burning",
+        "bukhaar lag raha",
+        "bukhār",
+        "kapkapi",
+        "thand lag rahi"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "discharge",
+      "title": "Unusual discharge",
+      "sign": "A strong unpleasant smell from vaginal discharge, with or without a measured fever.",
+      "concern": "Possible uterine or genital infection that could spread.",
+      "refs": [
+        1,
+        2,
+        4
+      ],
+      "cues": [
+        "foul smelling discharge",
+        "smelly discharge",
+        "discharge smells bad",
+        "bad smelling discharge",
+        "badbu",
+        "discharge smells",
+        "discharge stinks",
+        "bad smell from discharge",
+        "foul discharge",
+        "foul odor",
+        "foul odour",
+        "badboo",
+        "badbu aa rahi"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "abd",
+      "title": "Severe abdominal pain",
+      "sign": "Sudden, severe, worsening or unrelenting pain in the abdomen or pelvis.",
+      "concern": "Possible serious infection, bleeding or a blood pressure complication.",
+      "refs": [
+        1,
+        2,
+        4,
+        12
+      ],
+      "cues": [
+        "severe belly pain",
+        "severe abdominal pain",
+        "severe stomach pain",
+        "severe pelvic pain",
+        "pet mein tez dard",
+        "very bad stomach pain",
+        "severe pain in my stomach",
+        "severe pain in my belly",
+        "unbearable abdominal pain",
+        "pet me tez dard",
+        "pet mein bahut dard",
+        "pet me bahut dard",
+        "pet mein bahut tez dard",
+        "pet me bahut tez dard"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "vomit",
+      "title": "Severe nausea or vomiting",
+      "sign": "Repeated vomiting, inability to keep fluids down, or severe nausea preventing eating or drinking.",
+      "concern": "Dehydration or a serious underlying illness.",
+      "refs": [
+        2,
+        3
+      ],
+      "cues": [
+        "vomiting",
+        "throwing up",
+        "severe nausea",
+        "cannot keep water down",
+        "cannot keep fluids down",
+        "ulti",
+        "cannot keep anything down",
+        "cannot keep food down",
+        "cannot keep liquids down",
+        "throw up constantly",
+        "vomit repeatedly",
+        "baar baar ulti",
+        "paani nahi ruk raha",
+        "cannot keep down water",
+        "unable to keep fluids down"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "fatigue",
+      "title": "Overwhelming exhaustion",
+      "sign": "Sudden profound weakness or fatigue that makes routine activities or caring for the baby difficult.",
+      "concern": "May accompany severe anaemia, infection or another serious illness.",
+      "refs": [
+        1,
+        2,
+        13
+      ],
+      "cues": [
+        "extreme weakness",
+        "too weak to stand",
+        "overwhelming tiredness",
+        "too tired to get up",
+        "extreme exhaustion",
+        "bahut kamzori",
+        "overwhelming fatigue",
+        "too weak to get up",
+        "too weak to care for my baby",
+        "cannot get out of bed",
+        "bahut zyada kamzori",
+        "uth nahi pa rahi"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "wound",
+      "title": "Wound opening or poor healing",
+      "sign": "The C-section cut or stitches open, drain pus, fail to heal or become increasingly red, swollen or painful.",
+      "concern": "Wound separation or infection can worsen or spread.",
+      "refs": [
+        3,
+        4,
+        10,
+        12,
+        15
+      ],
+      "cues": [
+        "wound opened",
+        "wound is opening",
+        "pus",
+        "stitches opened",
+        "wound not healing",
+        "infected stitches",
+        "wound is not healing",
+        "wound has opened",
+        "wound is red",
+        "stitches are opening",
+        "incision is opening",
+        "incision is not healing",
+        "wound is leaking",
+        "stitches are infected",
+        "taanke khul gaye",
+        "taanke se peep",
+        "tanke khul gaye"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "harm",
+      "title": "Thoughts of harm",
+      "sign": "Thoughts about hurting oneself or the baby, including frightening unwanted thoughts.",
+      "concern": "Needs immediate, compassionate assessment of safety and mental health.",
+      "refs": [
+        2,
+        5,
+        15
+      ],
+      "cues": [
+        "hurt myself",
+        "harm myself",
+        "kill myself",
+        "hurt my baby",
+        "hurt the baby",
+        "harm the baby",
+        "harm my baby",
+        "suicidal",
+        "want to die",
+        "marna chahti",
+        "harming myself",
+        "hurting myself",
+        "hurting my baby",
+        "harming my baby",
+        "suicide",
+        "end my life",
+        "kill my baby",
+        "kill the baby",
+        "marne ka mann",
+        "khud ko nuksan",
+        "bachche ko nuksan",
+        "jeena nahi chahti",
+        "thoughts of self harm",
+        "want to hurt myself",
+        "harm herself",
+        "hurt herself",
+        "hurt her baby",
+        "hurt my child"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "confusion",
+      "title": "Sudden mental changes",
+      "sign": "Severe confusion, hearing voices, unusual fixed beliefs, or sudden extreme agitation or overactivity.",
+      "concern": "Postpartum psychosis or another acute illness may worsen rapidly.",
+      "refs": [
+        5,
+        6
+      ],
+      "cues": [
+        "confused",
+        "confusion",
+        "hearing voices",
+        "hallucinations",
+        "seeing things",
+        "delusions",
+        "hear voices",
+        "hears voices",
+        "hallucinating",
+        "seeing people who are not there",
+        "awaazein sunai",
+        "ajeeb awazein"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "urine",
+      "title": "Trouble passing urine",
+      "sign": "Unable to pass urine, no urge after delivery or catheter removal, or only passing very small amounts.",
+      "concern": "Retention can overfill the bladder and needs urgent assessment.",
+      "refs": [
+        9
+      ],
+      "cues": [
+        "cannot pee",
+        "cannot pass urine",
+        "unable to pass urine",
+        "cannot urinate",
+        "peshab nahi aa raha",
+        "cannot pass water",
+        "unable to urinate",
+        "cannot go pee",
+        "not passing urine",
+        "unable to pee",
+        "peshab nahi ho raha",
+        "susu nahi ho raha"
+      ],
+      "level": "now"
+    },
+    {
+      "id": "bleed",
+      "title": "Increasing bleeding",
+      "sign": "Bleeding that increases again or remains concerning, even below a pad-count example.",
+      "concern": "Retained tissue or uterine infection. Heavy loss needs immediate care.",
+      "refs": [
+        1,
+        4
+      ],
+      "cues": [
+        "bleeding",
+        "spotting",
+        "khoon",
+        "vaginal bleeding",
+        "blood loss",
+        "khoon aa raha",
+        "bleed",
+        "passing blood"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "anaemia",
+      "title": "Pallor or weakness",
+      "sign": "New paleness, unusual weakness or a history of significant blood loss.",
+      "concern": "Anaemia can impair recovery. Fainting or profound weakness needs immediate care.",
+      "refs": [
+        1,
+        2
+      ],
+      "cues": [
+        "pale",
+        "pallor",
+        "weakness",
+        "weak",
+        "kamzori",
+        "anaemia",
+        "anemia",
+        "paleness",
+        "unusually weak",
+        "kamjori",
+        "weakness ho rahi"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "pain",
+      "title": "Abdominal or perineal discomfort",
+      "sign": "New or concerning belly, pelvic or perineal pain or swelling around stitches.",
+      "concern": "Possible infection, injury or a problem with wound healing.",
+      "refs": [
+        1,
+        4,
+        13,
+        15
+      ],
+      "cues": [
+        "belly pain",
+        "stomach pain",
+        "abdominal pain",
+        "pelvic pain",
+        "perineal pain",
+        "stitches hurt",
+        "pet dard",
+        "pet mein dard",
+        "pain in my belly",
+        "tummy hurts",
+        "abdominal cramps",
+        "belly hurts",
+        "stomach hurts",
+        "stomach ache",
+        "tummy pain",
+        "lower abdomen hurts",
+        "pet me dard",
+        "pet dukhta hai",
+        "pet dukh raha hai",
+        "dard in my stomach",
+        "pelvic discomfort"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "uti",
+      "title": "Burning during urination",
+      "sign": "Stinging or pain when passing urine, urgency or repeated small amounts.",
+      "concern": "A urinary infection or bladder problem may need treatment.",
+      "refs": [
+        1,
+        9,
+        15
+      ],
+      "cues": [
+        "burning urination",
+        "burns when i pee",
+        "pain passing urine",
+        "peshab mein jalan",
+        "burning when i pee",
+        "burns when i urinate",
+        "painful urination",
+        "burning when passing urine",
+        "pain when i pee",
+        "peshab me jalan",
+        "susu mein jalan",
+        "peshab karte waqt jalan"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "control",
+      "title": "Loss of bladder or bowel control",
+      "sign": "New or bothersome leaking of urine or stool, or difficulty controlling bowel movements.",
+      "concern": "Pelvic floor problems or an injury during birth may need follow-up.",
+      "refs": [
+        1,
+        9,
+        10,
+        15
+      ],
+      "cues": [
+        "leaking urine",
+        "urine leakage",
+        "leaking stool",
+        "incontinence",
+        "cannot control my urine",
+        "cannot control my bowels",
+        "urine leaks",
+        "leak urine",
+        "leak stool",
+        "peshab rukta nahi"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "yellow",
+      "title": "Yellow eyes or skin",
+      "sign": "New yellowing of the whites of the eyes or skin.",
+      "concern": "Jaundice can signal a serious liver or bile duct problem. Seek urgent assessment.",
+      "refs": [
+        1,
+        8
+      ],
+      "cues": [
+        "yellow eyes",
+        "yellow skin",
+        "jaundice",
+        "peeli aankhen",
+        "eyes are yellow",
+        "skin is yellow",
+        "aankhen peeli",
+        "pili aankhen",
+        "peelia"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "swelling",
+      "title": "New swelling",
+      "sign": "New or increasing swelling in the face, hands or legs. Check urgently for a painful limb or marked facial swelling.",
+      "concern": "May be linked to blood pressure changes or a clot.",
+      "refs": [
+        1,
+        2
+      ],
+      "cues": [
+        "swelling",
+        "swollen",
+        "sujan",
+        "soojan",
+        "swell up",
+        "suj gaye",
+        "suj gaya",
+        "sujan hai"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "breast",
+      "title": "Breast pain or redness",
+      "sign": "A painful, hot or red area, a hard lump or increasing breast swelling.",
+      "concern": "Possible inflammation or mastitis. Infection can lead to an abscess.",
+      "refs": [
+        4,
+        13,
+        15
+      ],
+      "cues": [
+        "breast pain",
+        "sore breast",
+        "breast hurts",
+        "red breast",
+        "breast lump",
+        "breast swelling",
+        "pain in my breast",
+        "breast is red",
+        "breast is sore",
+        "painful breast",
+        "breast feels hot",
+        "breast mein dard",
+        "stan mein dard",
+        "cracked nipples",
+        "bleeding nipple",
+        "nipple pain"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "mood",
+      "title": "Sadness, anxiety or loss of interest",
+      "sign": "Distressing or persistent anxiety, hopelessness or loss of enjoyment. Seek help early if intense or lasting two weeks.",
+      "concern": "Possible depression or anxiety affecting daily life. Check safety immediately.",
+      "refs": [
+        1,
+        3,
+        5
+      ],
+      "cues": [
+        "sad",
+        "hopeless",
+        "anxiety",
+        "anxious",
+        "depressed",
+        "no interest",
+        "udaas",
+        "very low",
+        "loss of interest",
+        "depression",
+        "feeling down",
+        "do not enjoy anything",
+        "udasi",
+        "mann nahi lagta",
+        "bahut udaas",
+        "ghabrahat"
+      ],
+      "level": "contact"
+    },
+    {
+      "id": "bp",
+      "title": "Raised blood pressure",
+      "sign": "A new reading at or above 140 systolic or 90 diastolic warrants clinical advice. Severe readings need immediate care.",
+      "concern": "May signal postpartum hypertension or pre-eclampsia.",
+      "refs": [
+        7,
+        14
+      ],
+      "cues": [
+        "high bp",
+        "high blood pressure",
+        "bp high",
+        "blood pressure is high",
+        "blood pressure high",
+        "bp badha hua"
+      ],
+      "level": "contact"
+    }
+  ],
+  "topics": {
+    "headache": [
+      "Headache",
+      "headache",
+      "head hurts",
+      "head ache",
+      "head pain",
+      "sar dard",
+      "sir dard",
+      "sir mein dard",
+      "sar mein dard",
+      "sar me dard",
+      "sir me dard",
+      "sar dukh",
+      "sir dukh",
+      "head is hurting",
+      "my head aches",
+      "head is aching",
+      "head hurts a lot",
+      "sar mein dard hai",
+      "sir me dard hai",
+      "sir dukh raha hai",
+      "sar dukh raha hai",
+      "sirdard",
+      "sardard",
+      "headaches",
+      "pain in my head",
+      "pain in head"
+    ],
+    "tired": [
+      "Tiredness",
+      "tired",
+      "tiredness",
+      "fatigue",
+      "thakan",
+      "thakaan",
+      "exhausted",
+      "thak gayi",
+      "very tired"
+    ],
+    "wound_pain": [
+      "Wound or stitches",
+      "stitches",
+      "wound",
+      "incision",
+      "stitch pain",
+      "tanke",
+      "taanke",
+      "c section scar"
+    ],
+    "leg": [
+      "Arm or leg concern",
+      "leg pain",
+      "arm pain",
+      "pair dard",
+      "pair mein dard"
+    ],
+    "sick": [
+      "Nausea",
+      "nausea",
+      "nauseous",
+      "feeling sick"
+    ]
+  },
+  "questions": [
+    {
+      "topics": [
+        "mood"
+      ],
+      "flag": "harm",
+      "prompt": "Have you had thoughts of hurting yourself or your baby?",
+      "prompt_hi": "क्या आपको खुद को या अपने बच्चे को चोट पहुँचाने के विचार आए हैं?"
+    },
+    {
+      "topics": [
+        "mood"
+      ],
+      "flag": "confusion",
+      "prompt": "Have you felt very confused or heard or seen things others do not?",
+      "prompt_hi": "क्या आपको बहुत उलझन हुई है या ऐसी चीज़ें सुनाई या दिखाई दी हैं जो दूसरों को नहीं लगतीं?"
+    },
+    {
+      "topics": [
+        "bleed",
+        "anaemia"
+      ],
+      "flag": "loss",
+      "prompt": "Is the bleeding heavy or sudden, soaking a pad in an hour, or are you passing large clots or tissue?",
+      "prompt_hi": "क्या अचानक या बहुत ज़्यादा खून बह रहा है, एक घंटे में पैड भीग जाता है, या बड़े थक्के या मांस जैसे टुकड़े निकल रहे हैं?"
+    },
+    {
+      "topics": [
+        "swelling",
+        "bp",
+        "leg",
+        "tired",
+        "anaemia"
+      ],
+      "flag": "breath",
+      "prompt": "Are you having trouble breathing, even when lying down?",
+      "prompt_hi": "क्या आपको साँस लेने में तकलीफ़ हो रही है, लेटने पर भी?"
+    },
+    {
+      "topics": [
+        "headache",
+        "bp",
+        "swelling"
+      ],
+      "flag": "eyes",
+      "prompt": "Has your vision changed, for example blurring or flashing lights?",
+      "prompt_hi": "क्या आपकी नज़र में कोई बदलाव आया है, जैसे धुंधला दिखना या रोशनी चमकती दिखना?"
+    },
+    {
+      "topics": [
+        "headache",
+        "bp",
+        "swelling"
+      ],
+      "flag": "head",
+      "prompt": "Is there a severe headache, one that will not go away, or one that is getting worse?",
+      "prompt_hi": "क्या सिर में तेज़ दर्द है, दर्द ठीक नहीं हो रहा है या बढ़ रहा है?"
+    },
+    {
+      "topics": [
+        "headache",
+        "bleed",
+        "anaemia",
+        "tired"
+      ],
+      "flag": "faint",
+      "prompt": "Have you fainted or had ongoing or repeated dizziness?",
+      "prompt_hi": "क्या आप बेहोश हुई हैं या आपको लगातार या बार-बार चक्कर आ रहे हैं?"
+    },
+    {
+      "topics": [
+        "swelling",
+        "leg"
+      ],
+      "flag": "limb",
+      "prompt": "Is an arm or leg painful, hot, red or swollen, especially on one side?",
+      "prompt_hi": "क्या हाथ या पैर में दर्द, गरमाहट, लालिमा या सूजन है, खासकर एक तरफ़?"
+    },
+    {
+      "topics": [
+        "swelling",
+        "bp"
+      ],
+      "flag": "face",
+      "prompt": "Are your face or hands extremely swollen?",
+      "prompt_hi": "क्या आपके चेहरे या हाथों में बहुत ज़्यादा सूजन है?"
+    },
+    {
+      "topics": [
+        "pain",
+        "bleed",
+        "uti",
+        "sick"
+      ],
+      "flag": "abd",
+      "prompt": "Is there severe, persistent or worsening pain in your belly or pelvis?",
+      "prompt_hi": "क्या पेट या पेट के निचले हिस्से में तेज़ दर्द है, दर्द बना हुआ है या बढ़ रहा है?"
+    },
+    {
+      "topics": [
+        "bleed",
+        "pain"
+      ],
+      "flag": "discharge",
+      "prompt": "Have you noticed an unpleasant smell from vaginal discharge?",
+      "prompt_hi": "क्या योनि से निकलने वाले स्राव में बदबू आती है?"
+    },
+    {
+      "topics": [
+        "wound_pain",
+        "pain"
+      ],
+      "flag": "wound",
+      "prompt": "Is a wound opening, leaking pus, failing to heal or getting more painful or red?",
+      "prompt_hi": "क्या घाव खुल रहा है, उसमें से मवाद निकल रहा है, वह ठीक नहीं हो रहा है या उसमें दर्द या लालिमा बढ़ रही है?"
+    },
+    {
+      "topics": [
+        "uti",
+        "control"
+      ],
+      "flag": "urine",
+      "prompt": "Are you unable to pass urine or passing only tiny amounts?",
+      "prompt_hi": "क्या पेशाब नहीं हो रहा है या बहुत थोड़ा ही हो रहा है?"
+    },
+    {
+      "topics": [
+        "tired",
+        "anaemia",
+        "mood"
+      ],
+      "flag": "fatigue",
+      "prompt": "Are you suddenly so weak or tired that you cannot manage everyday tasks?",
+      "prompt_hi": "क्या अचानक इतनी कमज़ोरी या थकान है कि रोज़ के काम नहीं कर पा रही हैं?"
+    },
+    {
+      "topics": [
+        "sick"
+      ],
+      "flag": "vomit",
+      "prompt": "Are you repeatedly vomiting or unable to keep fluids down?",
+      "prompt_hi": "क्या बार-बार उल्टी हो रही है या पानी भी पेट में नहीं रुक रहा है?"
+    },
+    {
+      "topics": [
+        "breast",
+        "wound_pain",
+        "pain",
+        "uti",
+        "bleed",
+        "sick",
+        "tired"
+      ],
+      "flag": "temp",
+      "prompt": "Have you felt feverish or had shaking chills?",
+      "prompt_hi": "क्या आपको बुखार जैसा लगा है या ठंड से कंपकंपी हुई है?"
+    }
+  ]
+}
